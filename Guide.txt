@@ -1,0 +1,33 @@
+Wifi Server Pro 2.0   |   हिंदी गाइड
+
+पुराने ऐप से अपग्रेड
+दोनों तरफ 2.0 इस्तेमाल करें। नई pairing पुरानी version 1 से अलग है। PC पर पुरानी stream पूरी होने पर Stop करके पुरानी window बंद करें। नए desktop shortcut से Wifi Server Pro 2.0 खोलें। फोन में नई APK पिछली ऐप के ऊपर इंस्टॉल करें। QR फिर से स्कैन करें।
+
+Windows पर दो विकल्प
+• Wifi Server Pro.exe को डबल-क्लिक करके सीधे चलाएँ। अलग DLL या setup की जरूरत नहीं है।
+• Wifi Server Pro Setup.exe अपने खाते में 2.0 इंस्टॉल करता है और Desktop तथा Start menu में shortcut बनाता है। Windows publisher certificate शामिल नहीं है। दोबारा इंस्टॉल करने से पहले 2.0 के tray icon से Exit करें।
+• Run in background या Minimize से window tray में छिपती है। सक्रिय stream के दौरान X दबाने पर भी ऐप tray में जाता है। नीले icon पर double-click से वापस खोलें। Right-click से Stop session या Exit करें। लॉगिन पर ऑडियो अपने आप शुरू नहीं होता।
+
+PC से मोबाइल
+1. दोनों को एक ही भरोसेमंद नेटवर्क पर जोड़ें। Windows में System audio में वही playback device चुनें जिस पर वीडियो चल रहा है। Start broadcast दबाएँ। QR के ऊपर उसी नेटवर्क का IPv4 चुनें।
+2. मोबाइल में PC speaker > Scan QR code > Connect। QR न पढ़े तो IP और 16 अक्षर का कोड भरें। Windows Firewall पूछे तो अपने भरोसेमंद private network तक ही अनुमति रखें। TCP और UDP 39482 को इंटरनेट पर forward न करें।
+3. Stable 60 ms डिफॉल्ट है। टूटती आवाज में Extra stable 100 ms चुनकर दोबारा जोड़ें। अच्छे नेटवर्क पर Balanced 40 ms या Live 20 ms आजमाएँ। ये सिर्फ बफर के विकल्प हैं। कुल देरी अलग होती है।
+4. PC gain 100% या कम से शुरुआत करें। मोबाइल पर output level से आवाज बदलें। Windows के कुछ ड्राइवर mute करने पर capture भी बंद करते हैं। गड़बड़ी पर Mute PC output हटाएँ।
+5. फोन के Home पर Enable background notification दिखे तो अनुमति देकर Stop वाला notification चालू कर सकते हैं। Session स्क्रीन पर Run in background से ऐप पीछे चलता है। Stop session से ऑडियो बंद करें। Android Force stop या फोन रीस्टार्ट के बाद ऐप फिर खोलना होगा।
+
+सुरक्षा
+एक QR या कोड से एक डिवाइस जोड़ें। कोड सफल pairing के बाद बंद हो जाता है। दूसरा फोन या Stop के बाद वही फोन जोड़ने के लिए Invite another device से नया कोड बनाएँ। केवल अस्थायी नेटवर्क रुकावट पर ऐप उसी session में स्वतः वापस जुड़ता है। लगभग एक मिनट तक कोशिश होती है। Device manager से जुड़े फोन को हटाएँ। सभी पुराने कनेक्शन और reconnect keys हटाने के लिए host पर Stop करें। एक host पर अधिकतम आठ credentials हैं। सीमा भरने पर Stop करके नया session बनाएँ। QR, कोड और स्क्रीन निजी रखें। यह सेवा लोगों को राउटर बंद करने या रेडियो सिग्नल बाधित करने से नहीं रोक सकती।
+
+USB केबल से स्थिर कनेक्शन
+फोन को data cable से PC पर जोड़ें। Android की Network / Hotspot settings में USB tethering चालू करें। Windows में Refresh devices करें और USB network adapter का IP चुनें। उसी IP का QR मोबाइल से स्कैन करके PC speaker में जोड़ें। यदि Wi-Fi और USB दोनों हैं तो USB का IP चुने जाने पर उसी local route से audio भेजा जाता है। इंटरनेट की जरूरत नहीं है। USB tethering आपके मोबाइल का डेटा भी PC को दे सकती है। अपनी डेटा सेटिंग जाँचें। USB debugging की जरूरत नहीं। साधारण charging-only cable काम नहीं करेगी।
+
+Bluetooth, USB audio और 3.5 mm AUX
+• फोन में Bluetooth, USB & AUX खोलें। Android settings से Bluetooth device को pair करें। Refresh routes दबाएँ। Playback में Bluetooth, wired headphones, USB DAC या System default चुनें। Wi-Fi या USB से stream और Bluetooth पर playback एक साथ हो सकते हैं। यह दो रेडियो से एक ही डेटा भेजने का मोड नहीं है। Bluetooth में अलग delay हो सकता है।
+• सीधे फोन में wired input सुनने के लिए लाइन-इन वाला USB audio interface या compatible attenuated headset mic adapter चाहिए। PC का headphone/line out उस input में कम volume पर लगाएँ। Android में सही external input चुनकर USB / AUX line monitor चालू करें। इसमें mono input स्थानीय रूप से बजता है। Quiet volume से शुरू करें। External input हटने पर monitor रुकता है। दो headphone outputs को आपस में कभी न जोड़ें। फोन का हर 3.5 mm jack line-in नहीं होता।
+• PC से किसी जुड़ी USB या AUX source की आवाज भेजने के लिए Mic input में उसका Windows recording endpoint चुनें। USB DAC से PC का system audio भेजने के लिए System audio में उसका playback endpoint चुनें। Phone receiver में Windows के output devices चुने जा सकते हैं। डिवाइस बदलने के बाद Refresh devices करें।
+
+फोन से फोन और माइक
+Phone speaker में Share this phone’s media चुनें और Android अनुमति दें। दूसरे फोन पर Receive phone audio चुनें। जिन ऐप्स में playback capture की अनुमति नहीं है उनका ऑडियो नहीं आएगा। दो-तरफा बातचीत में headphones का इस्तेमाल करें।
+PC में Phone receiver > Start receiver और फोन में Mic studio > Send microphone to PC चुनें। Zoom या OBS को अलग recording endpoint चाहिए तो compatible signed virtual cable को अलग से इंस्टॉल करें। यह पैकेज driver नहीं लगाता।
+
+2.0 हटाने के लिए tray से Exit करें और अपने Desktop तथा Start menu का 2.0 shortcut हटाएँ। %LOCALAPPDATA%\Programs\Wifi Server Pro\2.0 के अंदर 2.0 की ऐप फाइलें हैं। अपने ऐप का Signing फ़ोल्डर सुरक्षित रखें।

@@ -1,0 +1,21 @@
+Wifi Server Pro 2.0 | Release checks | 17 December 2026
+
+Windows
+- Windows Sandbox ran the portable executable and setup check with exit code 0. The installed app self-test reported PASS for UI, tray minimize/restore, QR, encrypted control, tamper and wrong-code rejection, discovery, two clients, one-time pairing, revocation, stereo Opus, amplitude and repair of two consecutive lost frames.
+- On this PC the per-user installer created Desktop and Start menu shortcuts to version 2.0. Installed executable SHA-256 matched the portable file. Background launch was checked with no active broadcast. Neither Windows executable carries a publisher signature.
+
+Android
+- Signed release 2.0.0 (versionCode 3). Android 10 minimum, SDK 35 target. APK Signature Scheme v3 and zip alignment verified. Installed and launched on the Android 15 SDK emulator.
+- Signing certificate SHA-256
+  54dd68c0cca24c1b3ad3236379d1503865cedd69bdaed704b0a8e9c6a124a22e
+
+Streaming checks on the release APK and Windows build
+- Windows default playback endpoint WASAPI loopback with a short test tone. Android reported nonzero decoded peaks and advancing playback head. At the 300-frame snapshot there were 0 missing frames, 0 trimmed frames and 0 AudioTrack underruns.
+- Simulated packet loss. The sender omitted every tenth packet plus adjacent pairs at sequence residues 0 and 1 modulo 101. At the 900-frame snapshot, 105 frames were recovered, 2 required concealment, 0 were trimmed and AudioTrack reported 1 underrun. Its reserve increased from 6 to 8 frames.
+- With the Android service in the foreground, the activity was sent Home and the screen put to sleep. Emulator Wi-Fi was disabled then reenabled. The host logged a new packet counter and Android playback continued with nonzero peaks without entering the code again. The 2000-frame snapshot showed 2 underruns. Reconnection can interrupt playback.
+
+- Android microphone mode in the background transmitted to the Windows test receiver. The final Windows log sample counted 843 packets. This checks the transport with emulator input.
+
+Scope
+These are short automated checks. Audio was verified by decoded samples and playback counters, without listening on a physical phone. No end-to-end acoustic delay, long-run reliability or real phone battery behavior was measured. Physical Bluetooth, 3.5 mm, USB audio, USB tethering and phone-to-phone playback were not validated on this build. Two output jacks cannot provide an input. A supported audio interface may be required. Wi-Fi and Bluetooth can be used for separate network and playback roles. The app does not bond them for redundant transport.
+Pairing and integrity checks do not constitute an independent security audit. Use a trusted private network and keep invitation codes private. See Guide.txt for settings and SHA256.txt for file digests.
